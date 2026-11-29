@@ -931,7 +931,8 @@
         "araç klima"
       ],
       "angle": "Sıcak ve nemin akü, lastik ve klima üzerindeki genel etkisi, bakım rutini, aracı içinde çocuk ya da hayvan bırakmama uyarısı. Bakım aralığı ve maliyet rakamı verme; üretici kılavuzuna ve servise yönlendir. Araç muayenesine GİRME. Fiyat, oran, ücret, süre, tarih, istatistik ve kanun/madde numarası UYDURMA; rakam verme, güncel bilgi için ilgili resmî kuruma (Florida/ABD resmî siteleri) yönlendir. Hukuki ya da tıbbi tavsiye olmadığını belirt; vize/göçmenlik/oturum izni konusuna HİÇ girme.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-11-29"
     },
     {
       "id": "park-kurallari-ve-towing",
