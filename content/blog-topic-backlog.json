@@ -1185,6 +1185,210 @@
       "angle": "Cankurtaran direğindeki bayrakların genel mantığı, akıntıya kapılma durumunda sakin kalma ve kıyıya paralel yüzme, çocuklarla plajda dikkat. Bayrak anlamlarını kendinden uydurma; emin değilsen yerel cankurtaran ve belediye sitesine yönlendir. Tıbbi tavsiye verme. Fiyat, oran, ücret, süre, tarih, istatistik ve kanun/madde numarası UYDURMA; rakam verme, güncel bilgi için ilgili resmî kuruma (Florida/ABD resmî siteleri) yönlendir. Hukuki ya da tıbbi tavsiye olmadığını belirt; vize/göçmenlik/oturum izni konusuna HİÇ girme.",
       "status": "published",
       "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "q-orlando-mi-miami",
+      "slug": "miami-mi-orlando-mi-aileler-icin",
+      "title": "Aileler İçin Miami mi Orlando mu?",
+      "question": "Florida'da aileyle Miami mi Orlando mu daha uygun?",
+      "category": "Yerleşim",
+      "cluster": "yerlesim",
+      "priority": 2,
+      "keywords": [
+        "Orlando aile",
+        "Miami aile yaşamı",
+        "Florida nerede yaşanır",
+        "çocuklu aile Florida"
+      ],
+      "angle": "Yaşam tarzı karşılaştırması; fiyat ve okul puanı uydurma, resmî okul bölgesi sitelerine yönlendir. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-tampa",
+      "slug": "tampa-bay-yasam-rehberi",
+      "title": "Tampa Bay'de Yaşam: Turkler İçin Genel Bakış",
+      "question": "Tampa'da yaşamak nasıl?",
+      "category": "Yerleşim",
+      "cluster": "yerlesim",
+      "priority": 2,
+      "keywords": [
+        "Tampa yaşam",
+        "Tampa Bay",
+        "St. Petersburg Florida",
+        "Florida batı kıyısı"
+      ],
+      "angle": "Semt karakterleri ve ulaşım; rakam yok. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-jax",
+      "slug": "jacksonville-yasam-rehberi",
+      "title": "Jacksonville'de Yaşam Nasıl?",
+      "question": "Jacksonville'de yaşamak nasıl?",
+      "category": "Yerleşim",
+      "cluster": "yerlesim",
+      "priority": 3,
+      "keywords": [
+        "Jacksonville yaşam",
+        "Florida kuzey",
+        "Jacksonville taşınmak",
+        "sakin şehir Florida"
+      ],
+      "angle": "Rakam yok. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-ft",
+      "slug": "fort-lauderdale-ve-broward-yasam",
+      "title": "Fort Lauderdale ve Broward'da Yaşam",
+      "question": "Broward County'de yaşamak nasıl?",
+      "category": "Yerleşim",
+      "cluster": "yerlesim",
+      "priority": 2,
+      "keywords": [
+        "Fort Lauderdale yaşam",
+        "Broward County",
+        "Weston Florida",
+        "Miami yakını yaşam"
+      ],
+      "angle": "Rakam yok. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-arac-ehliyet-cevir",
+      "slug": "turk-ehliyetini-florida-ehliyetine-cevirmek",
+      "title": "Türk Ehliyeti Florida Ehliyetine Nasıl Çevrilir?",
+      "question": "Türk ehliyetimi Florida'da çevirebilir miyim?",
+      "category": "Ehliyet ve Araç",
+      "cluster": "ehliyet-arac",
+      "priority": 1,
+      "keywords": [
+        "Türk ehliyeti Florida",
+        "ehliyet çevirme Amerika",
+        "FLHSMV",
+        "Florida ehliyet belgeleri"
+      ],
+      "angle": "Genel süreç; uygunluk ve belge listesini FLHSMV'den doğrulat. Rakam yok, göçmenlik konusuna girme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-ssn",
+      "slug": "amerikada-ssn-olmadan-gunluk-isler",
+      "title": "SSN Olmadan Florida'da Günlük İşler",
+      "question": "SSN olmadan banka, telefon, ev kiralanır mı?",
+      "category": "Finans",
+      "cluster": "finans",
+      "priority": 1,
+      "keywords": [
+        "SSN olmadan banka",
+        "ITIN nedir",
+        "SSN olmadan ev kiralama",
+        "Amerika yeni gelenler"
+      ],
+      "angle": "Seçenekleri genel anlat; kurum bazında değişir; vize/oturum konusuna girme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-deposit",
+      "slug": "florida-depozito-iadesi-nasil-alinir",
+      "title": "Florida'da Kira Depozitosu Nasıl Geri Alınır?",
+      "question": "Florida'da depozito iadesi nasıl olur?",
+      "category": "Konut",
+      "cluster": "konut",
+      "priority": 1,
+      "keywords": [
+        "Florida depozito iadesi",
+        "security deposit Florida",
+        "kira depozitosu",
+        "ev teslim"
+      ],
+      "angle": "Florida kanununun genel akışı; süre rakamı verme, resmî metne yönlendir. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-hava-tasinma",
+      "slug": "florida-tasinirken-en-uygun-ay",
+      "title": "Florida'ya Taşınmak İçin Hangi Ay?",
+      "question": "Florida'ya taşınırken hangi dönem tercih edilir?",
+      "category": "Günlük Hayat",
+      "cluster": "gunluk-hayat",
+      "priority": 2,
+      "keywords": [
+        "Florida taşınma zamanı",
+        "kasırga sezonu taşınma",
+        "Florida yaz sıcağı",
+        "okul başlangıcı"
+      ],
+      "angle": "Kasırga sezonu, okul takvimi, sıcaklık; kesin tarih uydurma. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-fatura",
+      "slug": "florida-ilk-ay-faturalari-ve-butce-kalemleri",
+      "title": "Florida'da İlk Ayın Bütçe Kalemleri",
+      "question": "Florida'da ilk ay hangi masraflar çıkar?",
+      "category": "Yerleşim",
+      "cluster": "yerlesim",
+      "priority": 1,
+      "keywords": [
+        "Florida ilk ay masraf",
+        "yaşam maliyeti Florida",
+        "depozito peşin kira",
+        "taşınma bütçesi"
+      ],
+      "angle": "Kalem listesi; rakam yok. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-medicaid",
+      "slug": "florida-cocuk-saglik-programi-kidcare",
+      "title": "Florida KidCare: Çocuk Sağlık Programı Nedir?",
+      "question": "Çocuğum için Florida KidCare'e nasıl başvurulur?",
+      "category": "Sağlık",
+      "cluster": "saglik",
+      "priority": 2,
+      "keywords": [
+        "Florida KidCare",
+        "çocuk sağlık sigortası",
+        "CHIP Florida",
+        "Medicaid çocuk"
+      ],
+      "angle": "Genel bilgi, uygunluk resmî siteden; vize/oturum konusuna girme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-ucus",
+      "slug": "turkiyeden-florida-ucus-rotalari",
+      "title": "Türkiye'den Florida'ya Uçuş: Rota Seçenekleri",
+      "question": "Türkiye'den Florida'ya nasıl uçulur?",
+      "category": "Günlük Hayat",
+      "cluster": "gunluk-hayat",
+      "priority": 2,
+      "keywords": [
+        "Türkiye Florida uçak",
+        "İstanbul Miami direkt",
+        "Orlando uçuş",
+        "aktarmalı uçuş"
+      ],
+      "angle": "İstanbul-Miami ve aktarma mantığı; fiyat ve sefer sayısı verme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-ssl-toll",
+      "slug": "florida-arac-kiralarken-sunpass",
+      "title": "Florida'da Kiralık Araçta Geçiş Ücretleri",
+      "question": "Kiralık araçta toll nasıl ödenir?",
+      "category": "Ehliyet ve Araç",
+      "cluster": "ehliyet-arac",
+      "priority": 2,
+      "keywords": [
+        "kiralık araç toll",
+        "SunPass kiralık",
+        "e-toll",
+        "Florida ücretli yol turist"
+      ],
+      "angle": "Kiralama şirketi programları genel; ücret verme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
     }
   ]
 }
