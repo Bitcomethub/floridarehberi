@@ -1287,7 +1287,8 @@
         "Amerika yeni gelenler"
       ],
       "angle": "Seçenekleri genel anlat; kurum bazında değişir; vize/oturum konusuna girme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "q-deposit",

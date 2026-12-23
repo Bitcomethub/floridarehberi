@@ -6607,5 +6607,100 @@
     ],
     "status": "published",
     "generated": true
+  },
+  {
+    "slug": "amerikada-ssn-olmadan-gunluk-isler",
+    "title": "SSN Olmadan Florida'da Günlük İşler",
+    "question": "SSN olmadan banka, telefon, ev kiralanır mı?",
+    "excerpt": "Evet, SSN olmadan banka hesabı, telefon hattı ve kiralık ev bulmak çoğu durumda mümkün; ancak kabul edilen belgeler ve ek şartlar kurumdan kuruma değişir. ITIN, depozito ve karşılaştırma ölçütleri bu rehberde.",
+    "keywords": [
+      "SSN olmadan banka",
+      "ITIN nedir",
+      "SSN olmadan ev kiralama",
+      "Amerika yeni gelenler",
+      "SSN olmadan telefon hattı",
+      "ITIN ile banka hesabı",
+      "SSN olmadan elektrik hesabı açma"
+    ],
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "intro": [
+      "Evet, çoğu durumda SSN (Sosyal Güvenlik Numarası) olmadan hesap açılabilir, ön ödemeli telefon hattı alınabilir ve ev kiralanabilir; ancak her adımda kabul edilen belgeler ve ek şartlar kurumdan kuruma değişir. Tek bir doğru cevap yoktur, seçenekler vardır.",
+      "Bu yazı genel bir çerçeve sunar; belirli bir banka, operatör ya da ev sahibinin kuralını garanti etmez. Rakamlar, depozitolar ve şartlar sık değişir, bu yüzden güncel bilgiyi ilgili kurumun kendi sayfasından doğrulayın. Bağlayıcı bilgi resmî kurumundur. Vergi ve hukuk konularında yazı tavsiye niteliği taşımaz."
+    ],
+    "sections": [
+      {
+        "heading": "SSN olmadan Florida'da banka hesabı açılır mı?",
+        "body": [
+          "Evet, bazı bankalar ve kredi birlikleri (credit union) SSN olmadan hesap açabilir, ama bu bir hak değil, kurumun kendi politikasıdır. Aynı şehirde bir şube kabul ederken diğeri geri çevirebilir. Bu yüzden tek bir kuruma güvenmek yerine birkaç seçeneği aramak mantıklıdır.",
+          "Kurumlar genellikle kimliğinizi doğrulamak için geçerli bir pasaport ya da başka bir resmî fotoğraflı belge, Florida'daki güncel adresinizi gösteren bir kanıt ve vergi numarası olarak SSN ya da ITIN ister. Hangi belgelerin kabul edildiği kurumdan kuruma değişir; şubeye gitmeden önce web sayfasından ya da telefonla sormak zaman kazandırır.",
+          "Karşılaştırırken şunlara bakın: hesap açma için hangi belgeler isteniyor, aylık bakiye şartı ve hesap işletim ücreti var mı, debit kartı (banka kartı) hemen veriliyor mu, ve hesap SSN sonradan alındığında güncellenebiliyor mu. Güncel şartlar kurumun kendi sayfasında yazar; üçüncü kişilerin anlattığına değil oraya güvenin. Mevduat sigortası kapsamını da sorun: bankalarda FDIC, kredi birliklerinde NCUA bu işi üstlenir."
+        ]
+      },
+      {
+        "heading": "ITIN nedir ve SSN yerine geçer mi?",
+        "body": [
+          "ITIN (Individual Taxpayer Identification Number), ABD İç Gelir İdaresi'nin (IRS) SSN'si olmayan kişilere vergi işlemleri için verdiği dokuz haneli bir vergi kimlik numarasıdır. Yalnızca vergi beyanı ve vergiyle ilgili kayıtlar içindir; SSN'nin yerini her alanda tutmaz.",
+          "Bazı bankalar hesap açılışında ITIN'i vergi numarası olarak kabul eder, bazıları kabul etmez. Aynı durum bazı kredi başvuruları için de geçerlidir. Başvuru şekli, gerekli formlar ve işlem süresi IRS'in kendi sayfasında anlatılır; güncel bilgiyi oradan doğrulayın. Banka görevlisi ITIN sorarsa, numarayı gösteren resmî IRS yazısını yanınızda bulundurmak işi hızlandırır; kurum hangi belgeyi görmek istediğini kendisi belirler. Eşleşmeyen isim yazımları da gecikme yaratabilir.",
+          "Vergi yükümlülüğünüzün olup olmadığı ve ITIN'e ihtiyacınız bulunup bulunmadığı kişiye göre değişir. Bu yazı vergi tavsiyesi değildir; kendi durumunuz için IRS'e ya da yetkili bir vergi uzmanına (CPA veya enrolled agent) danışın. ITIN ile SSN'yi karıştırmayın: formlarda ikisi için ayrı alanlar ve ayrı kurallar olabilir."
+        ]
+      },
+      {
+        "heading": "SSN olmadan cep telefonu hattı nasıl alınır?",
+        "body": [
+          "Evet, SSN olmadan cep telefonu hattı almak mümkündür, ama yöntem seçimine göre kolaylık değişir. Ön ödemeli (prepaid) hatlarda genellikle kredi sorgusu yapılmaz; bir kimlik ve ödeme yöntemi yeterli olabilir. Faturalı (postpaid) hatlarda ise operatörler çoğu zaman kredi geçmişine bakar. Hangi seçeneğin açık olduğu operatöre, mağazaya ve döneme göre farklılaşır; aynı operatörün bayileri bile farklı uygulayabilir. Bu yüzden iki üç mağazaya sormak çoğu zaman makuldür.",
+          "SSN yoksa faturalı hatta ya depozito (güvence bedeli) istenir, ya başvuru reddedilir ya da ITIN gibi alternatif bir numara kabul edilir. Depozito tutarı operatöre ve plana göre değişir; rakamı operatörün güncel sayfasından ya da mağazadan öğrenin.",
+          "Hat alırken şunları karşılaştırın: sözleşme süresi ve erken çıkış koşulları, cihazın taksitle mi peşin mi alındığı, numara taşıma (kendi numaranızı yeni operatöre aktarma) imkânı ve yurt dışı arama seçenekleri. Daha sonra SSN edinirseniz prepaid hattınızı faturalı plana çevirmek için operatöre yeniden başvurabilirsiniz."
+        ]
+      },
+      {
+        "heading": "SSN olmadan ev kiralamak mümkün mü?",
+        "body": [
+          "Evet, SSN olmadan ev kiralamak mümkündür, ancak ev sahibine ya da yönetim şirketine bağlıdır. Kira sözleşmesi (lease) için SSN çoğunlukla kredi ve geçmiş kontrolünde kullanılır; ev sahipleri asıl olarak kimlik, gelir ve ödeme güvenilirliği hakkında kanıt ister. Büyük apartman komplekslerinde süreç daha standarttır ve SSN sorusu forma gömülüdür; bireysel ev sahipleri ise bazen daha esnek davranabilir; bu kesin bir kural değildir.",
+          "SSN yoksa ev sahipleri genellikle şu yollardan birini ister: daha yüksek güvence bedeli (security deposit), birkaç ayı önceden ödeme, kefil (cosigner), banka hesap dökümü ya da gelir belgesi. Hangisinin kabul edileceği ve tutarı ilana, mülke ve ilçeye göre değişir.",
+          "Başvuru ücreti, depozito ve peşin ödeme taleplerini yazılı isteyin; sözleşmeyi imzalamadan önce tüm koşulları okuyun. Kiracı hakları Florida yasalarında (Florida Statutes, Bölüm 83) düzenlenir ve depozitonun nasıl saklanacağı gibi konular orada geçer. Bu bilgi hukuki tavsiye değildir; ihtilafta yetkili bir avukata ya da resmî kuruma danışın."
+        ]
+      },
+      {
+        "heading": "Elektrik, su ve internet için SSN gerekir mi?",
+        "body": [
+          "Elektrik, su, gaz ve internet gibi hizmetler için SSN her zaman şart değildir, ama sağlayıcıya göre değişir. Birçok sağlayıcı kimlik doğrulamasında SSN'yi kolaylık olarak kullanır; yoksa alternatif olarak pasaport veya benzeri resmî kimlik ve adres kanıtı isteyebilir. Başvuruyu çevrimiçi yaparken SSN alanı zorunlu görünüyorsa, telefonla aramak ya da ofise gitmek çoğu zaman alternatif bir yol açar. Ofise giderken kimlik belgenizi ve kira sözleşmenizi yanınıza alın.",
+          "Sık görülen çözüm, SSN yerine depozito yatırmaktır. Depozito tutarı sağlayıcıya, konutun büyüklüğüne ve kullanım geçmişine göre değişir ve genellikle belli bir süre düzenli ödeme yapıldıktan sonra iade edilir ya da faturaya mahsup edilir; iade koşulunu baştan sorun.",
+          "Bazı kiralık dairelerde internet ya da su gibi hizmetler kiraya dahildir; bu durumda ayrı hesap açmanız gerekmeyebilir. Elektrik sağlayıcınızı çoğunlukla bölgeniz belirler; seçim hakkınız olmayabilir. Şikâyet ve tarife denetimi için Florida Public Service Commission'ın sayfasına bakabilirsiniz; bağlayıcı bilgi resmî kurumundur."
+        ]
+      },
+      {
+        "heading": "Florida'ya yeni gelen biri SSN yokken günlük işlere nasıl hazırlanmalı?",
+        "body": [
+          "En pratik hazırlık, belgeleri tek bir dosyada toplamaktır: geçerli pasaport, Florida adresini gösteren kira sözleşmesi ya da fatura, ITIN varsa IRS yazısı, önceki ülkenizden banka referansı veya hesap dökümü ve gelir kanıtı. Bu set bankada, telefon mağazasında ve kira başvurusunda tekrar tekrar işe yarar. Türkçe düzenlenmiş belgelerin İngilizce çevirisini de hazır tutmak ve birer kopya almak işlemi kolaylaştırır.",
+          "Sıralama da önemlidir. Adres kanıtı olmadan hesap açmak zor olabilir; hesap olmadan kira ödemek ya da depozito yatırmak zorlaşabilir. Kısa süreli bir adresle başlayıp önce telefon hattını ve banka hesabını ayarlamak, sonra kalıcı kiraya geçmek daha az sürtünmeli bir yol olabilir.",
+          "Sahtekârlıklara dikkat edin: SSN ya da ITIN bilginizi yalnızca doğruladığınız kuruma verin; sizi arayan ve acil ödeme isteyen kişilere vermeyin. Kuralları değişebilen her konuda, yani banka şartları, hat depozitosu, kira koşulları için güncel bilgiyi ilgili kurumun kendi sayfasından doğrulayın. Bağlayıcı bilgi resmî kurumundur."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "SSN olmadan banka hesabı açılır mı?",
+        "a": "Bazı bankalar ve kredi birlikleri açar, bazıları açmaz; karar kurumun kendi politikasıdır. Genellikle geçerli bir pasaport, Florida adresi kanıtı ve SSN ya da ITIN gibi bir vergi numarası istenir. Gerekli belgeleri kurumun kendi sayfasından ya da şubesinden doğrulayın; bağlayıcı bilgi resmî kurumundur."
+      },
+      {
+        "q": "ITIN nedir?",
+        "a": "ITIN, IRS'in SSN'si olmayan kişilere vergi işlemleri için verdiği dokuz haneli vergi kimlik numarasıdır. SSN'nin yerini her alanda tutmaz, ancak bazı bankalar ve kredi kuruluşları vergi numarası olarak kabul edebilir. Başvuru koşulları için IRS'in sayfasına bakın; bu yazı vergi tavsiyesi değildir."
+      },
+      {
+        "q": "SSN olmadan telefon hattı alınabilir mi?",
+        "a": "Evet, özellikle ön ödemeli (prepaid) hatlarda çoğu durumda mümkündür. Faturalı hatlarda operatör kredi geçmişine baktığı için depozito isteyebilir, alternatif bir numara kabul edebilir ya da başvuruyu reddedebilir. Güncel şartlar operatöre ve mağazaya göre değişir; operatörün kendi sayfasından doğrulayın."
+      },
+      {
+        "q": "SSN'si olmayan biri ev kiralamak için neler sunabilir?",
+        "a": "Ev sahipleri genellikle kimlik, gelir kanıtı, banka hesap dökümü, kefil ya da daha yüksek güvence bedeli gibi alternatifleri değerlendirir. Hangisinin kabul edileceği mülke ve ilçeye göre değişir. Kiracı haklarıyla ilgili bağlayıcı bilgi Florida Statutes Bölüm 83'tedir; hukuki konuda yetkili bir avukata danışın."
+      },
+      {
+        "q": "Bu bilgiler değişir mi, güncel şartları nereden öğrenirim?",
+        "a": "Evet, banka şartları, depozito tutarları ve başvuru kriterleri sık değişir. Güncel bilgiyi ilgili bankanın, operatörün, sağlayıcının ya da ev sahibinin kendi sayfasından veya doğrudan kendisinden öğrenin. Vergi için IRS, kiracı hakları için Florida yasaları bağlayıcıdır; bağlayıcı bilgi resmî kurumundur."
+      }
+    ],
+    "status": "published",
+    "generated": true
   }
 ]
