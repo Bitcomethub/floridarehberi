@@ -1340,7 +1340,11 @@
         "taşınma bütçesi"
       ],
       "angle": "Kalem listesi; rakam yok. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "needs_review",
+      "reviewAttempts": 1,
+      "problems": [
+        "intro ilk cümlesi soruyla yeterince örtüşmüyor (örtüşen kök: 1) — soruyu doğrudan yanıtla"
+      ]
     },
     {
       "id": "q-medicaid",
