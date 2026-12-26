@@ -1201,7 +1201,8 @@
         "çocuklu aile Florida"
       ],
       "angle": "Yaşam tarzı karşılaştırması; fiyat ve okul puanı uydurma, resmî okul bölgesi sitelerine yönlendir. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-26"
     },
     {
       "id": "q-tampa",
