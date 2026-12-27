@@ -1219,7 +1219,8 @@
         "Florida batı kıyısı"
       ],
       "angle": "Semt karakterleri ve ulaşım; rakam yok. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "q-jax",
