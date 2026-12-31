@@ -1383,7 +1383,8 @@
         "aktarmalı uçuş"
       ],
       "angle": "İstanbul-Miami ve aktarma mantığı; fiyat ve sefer sayısı verme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-31"
     },
     {
       "id": "q-ssl-toll",
